@@ -20,6 +20,6 @@ jobs:
         with: {name: inext-admin-apk, path: flutter-admin/build/app/outputs/flutter-apk/app-debug.apk}
       - uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.1-flutter
+          tag_name: v1.2-flutter
           name: I-Next Admin Flutter APK
           files: flutter-admin/build/app/outputs/flutter-apk/app-debug.apk
